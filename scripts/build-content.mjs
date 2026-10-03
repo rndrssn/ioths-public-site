@@ -13,14 +13,29 @@ function blockHTML(block) {
 
 // The document stylesheet draws a rule above each section, so every h2 opens
 // one; anything before the first h2 is the page's lead.
-function sectioned(blocks) {
+function sectioned(blocks, afterLead = []) {
   const groups = [[]];
   for (const block of blocks) {
     if (typeof block !== 'string' && block.level === 2) groups.push([]);
     groups.at(-1).push(blockHTML(block));
   }
   const [lead, ...sections] = groups;
-  return [...lead, ...sections.map((section) => `<section>\n      ${section.join('\n      ')}\n    </section>`)].join('\n    ');
+  return [...lead, ...afterLead, ...sections.map((section) => `<section>\n      ${section.join('\n      ')}\n    </section>`)].join('\n    ');
+}
+
+// A guide names a film recorded with the app (assets/marketing/preview-<film>.*);
+// it plays after the lead with the landing page's controls and pause button.
+function filmFigure(guide) {
+  const { film, filmlabel: label, filmcaption: caption } = guide.fields;
+  const id = `film-${film}`;
+  return `<figure class="journal-shots journal-video" data-preview-video>
+      <div class="journal-plate-head journal-label"><span>${escapeHTML(label)}</span><button type="button" class="journal-video-toggle" aria-controls="${id}" hidden><span data-video-state="playing">Pause</span><span data-video-state="paused" hidden>Play</span></button></div>
+      <video id="${id}" class="journal-preview-video" controls muted loop playsinline preload="none" poster="/assets/marketing/preview-${film}-poster.png" data-mobile-poster="/assets/marketing/preview-${film}-mobile-poster.png" aria-describedby="${id}-caption">
+        <source src="/assets/marketing/preview-${film}-mobile.mp4" type="video/mp4" media="(max-width: 600px)">
+        <source src="/assets/marketing/preview-${film}.mp4" type="video/mp4">
+      </video>
+      <figcaption id="${id}-caption" class="journal-plate-caption">${escapeHTML(caption)}</figcaption>
+    </figure>`;
 }
 
 function breadcrumbs(items) {
@@ -30,7 +45,7 @@ function breadcrumbs(items) {
   };
 }
 
-function page({ urlPath, title, description, label, ogType, structuredData, main }) {
+function page({ urlPath, title, description, label, ogType, structuredData, main, scripts = [] }) {
   const url = `${siteURL}${urlPath}`;
   return `<!DOCTYPE html>
 <html lang="en" data-theme="plain-readable">
@@ -62,7 +77,7 @@ function page({ urlPath, title, description, label, ogType, structuredData, main
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-</head>
+${scripts.map((src) => `  <script src="${src}" defer></script>\n`).join('')}</head>
 <body class="journal-document">
   <a class="journal-document-skip" href="#main">Skip to content</a>
   <header class="journal-document-header">
@@ -103,6 +118,14 @@ for (const guide of guides) {
   }
   assert.match(guide.fields.published, /^\d{4}-\d{2}-\d{2}$/, `${guide.file} published must be an ISO date`);
   assert.match(guide.fields.updated, /^\d{4}-\d{2}-\d{2}$/, `${guide.file} updated must be an ISO date`);
+  if (guide.fields.film) {
+    assert.match(guide.fields.film, /^[a-z0-9-]+$/, `${guide.file} film must be a lowercase asset name`);
+    for (const field of ['filmlabel', 'filmcaption']) assert.match(guide.fields[field] ?? '', /\S/, `${guide.file} needs ${field} with its film`);
+    for (const suffix of ['.mp4', '-mobile.mp4', '-poster.png', '-mobile-poster.png']) {
+      const asset = path.join(repositoryRoot, 'assets', 'marketing', `preview-${guide.fields.film}${suffix}`);
+      assert.ok(fs.existsSync(asset), `${guide.file} film needs ${path.relative(repositoryRoot, asset)}`);
+    }
+  }
 }
 
 const changelog = readCollection('changelog').map((entry) => {
@@ -142,7 +165,8 @@ for (const guide of guides) {
     main: `<p class="journal-document-label journal-document-accent"><a href="/guides/">Guides</a></p>
     <h1>${escapeHTML(guide.fields.title)}</h1>
     <p class="meta">Updated ${displayDate(guide.fields.updated)}</p>
-    ${sectioned(renderMarkdown(guide.body))}`,
+    ${sectioned(renderMarkdown(guide.body), guide.fields.film ? [filmFigure(guide)] : [])}`,
+    scripts: guide.fields.film ? ['/assets/preview-video.js'] : [],
   }));
 }
 

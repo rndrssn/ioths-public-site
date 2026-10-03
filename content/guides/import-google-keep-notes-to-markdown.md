@@ -2,7 +2,10 @@
 title: Move Google Keep notes to Markdown on iPhone
 description: Import a Google Takeout export of Google Keep into ioths on iPhone or iPad. Notes, checklists, labels, and photos become plain Markdown files, on device.
 published: 2026-10-01
-updated: 2026-10-01
+updated: 2026-10-03
+film: keep
+filmlabel: From Google Keep
+filmcaption: A Google Takeout Keep folder chosen in ioths, the counts shown before anything is written, the import, the notes under the gglkeep tag, and an imported checklist with the Markdown file behind it.
 ---
 
 ioths can turn your Google Keep notes into plain Markdown files on your iPhone or iPad. You export Keep with Google Takeout, unpack the download in the Files app, and choose the `Keep` folder. The import runs entirely on your device: no Google sign-in, no network request, and no ongoing connection to your Google account.

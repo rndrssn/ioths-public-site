@@ -1,6 +1,6 @@
 {
   "locale": "en",
-  "sourceDigest": "e8c0d9b05128d3712077666896a9831d0d3993ad2390591ec753dd13b9fba970",
+  "sourceDigest": "26bc2e088a3df4b79f70ac92b97171a4e4d442733e09925cfbe4ce30a706ff2b",
   "entries": [
     {
       "id": "metadata.title",
@@ -258,347 +258,357 @@
       "context": "P content. Preserve any inline HTML tags and attributes."
     },
     {
-      "id": "content.a.34",
+      "id": "content.span.34",
+      "source": "PDFs become notes",
+      "context": "SPAN content. Preserve any inline HTML tags and attributes."
+    },
+    {
+      "id": "content.button.35",
+      "source": "<span data-video-state=\"playing\">Pause</span><span data-video-state=\"paused\" hidden>Play</span>",
+      "context": "BUTTON content. Preserve any inline HTML tags and attributes."
+    },
+    {
+      "id": "content.a.36",
       "source": "<img src=\"/assets/marketing/download-on-the-app-store.svg\" alt=\"Download on the App Store\" width=\"144\" height=\"48\">",
       "context": "A content. Preserve any inline HTML tags and attributes."
     },
     {
-      "id": "content.p.35",
+      "id": "content.p.37",
       "source": "For iPhone and iPad.<br>No ioths account required.",
       "context": "P content. Preserve any inline HTML tags and attributes."
     },
     {
-      "id": "content.p.36",
+      "id": "content.p.38",
       "source": "02 / How it works",
       "context": "P content. Preserve any inline HTML tags and attributes."
     },
     {
-      "id": "content.p.37",
+      "id": "content.p.39",
       "source": "An example note, with its follow-up work.",
       "context": "P content. Preserve any inline HTML tags and attributes."
     },
     {
-      "id": "content.h2.38",
+      "id": "content.h2.40",
       "source": "Keep the task with its context.",
       "context": "H2 content. Preserve any inline HTML tags and attributes."
     },
     {
-      "id": "content.p.39",
+      "id": "content.p.41",
       "source": "The example below starts with a question about a changed deadline. The next steps appear in the same note, beside the reason for doing them.",
       "context": "P content. Preserve any inline HTML tags and attributes."
     },
     {
-      "id": "content.span.40",
+      "id": "content.span.42",
       "source": "Fig. 01 / From note to task",
       "context": "SPAN content. Preserve any inline HTML tags and attributes."
     },
     {
-      "id": "content.span.41",
+      "id": "content.span.43",
       "source": "ioths",
       "context": "SPAN content. Preserve any inline HTML tags and attributes."
     },
     {
-      "id": "content.p.42",
+      "id": "content.p.44",
       "source": "Try it: choose a stage of the note",
       "context": "P content. Preserve any inline HTML tags and attributes."
     },
     {
-      "id": "content.button.43",
+      "id": "content.button.45",
       "source": "01 / Note",
       "context": "BUTTON content. Preserve any inline HTML tags and attributes."
     },
     {
-      "id": "content.button.44",
+      "id": "content.button.46",
       "source": "02 / Checklist",
       "context": "BUTTON content. Preserve any inline HTML tags and attributes."
     },
     {
-      "id": "content.button.45",
+      "id": "content.button.47",
       "source": "03 / Working",
       "context": "BUTTON content. Preserve any inline HTML tags and attributes."
     },
     {
-      "id": "content.h3.46",
+      "id": "content.h3.48",
       "source": "The question is still open.",
       "context": "H3 content. Preserve any inline HTML tags and attributes."
     },
     {
-      "id": "content.p.47",
+      "id": "content.p.49",
       "source": "The note records what changed and what remains uncertain. That is enough to come back to, even before there is an answer.",
       "context": "P content. Preserve any inline HTML tags and attributes."
     },
     {
-      "id": "content.span.48",
+      "id": "content.span.50",
       "source": "In the library",
       "context": "SPAN content. Preserve any inline HTML tags and attributes."
     },
     {
-      "id": "content.li.49",
+      "id": "content.li.51",
       "source": "<span>Why are we reviewing this again?</span><span class=\"journal-tag\">#delivery</span>",
       "context": "LI content. Preserve any inline HTML tags and attributes."
     },
     {
-      "id": "content.h3.50",
+      "id": "content.h3.52",
       "source": "There is something to check.",
       "context": "H3 content. Preserve any inline HTML tags and attributes."
     },
     {
-      "id": "content.p.51",
+      "id": "content.p.53",
       "source": "A checklist makes the follow-up explicit. Its open items also appear in Tasks, alongside items from other notes. The original question stays where it was written.",
       "context": "P content. Preserve any inline HTML tags and attributes."
     },
     {
-      "id": "content.span.52",
+      "id": "content.span.54",
       "source": "In Tasks",
       "context": "SPAN content. Preserve any inline HTML tags and attributes."
     },
     {
-      "id": "content.li.53",
+      "id": "content.li.55",
       "source": "<span class=\"journal-check\" aria-hidden=\"true\"></span><span>Compare scope with the deadline</span>",
       "context": "LI content. Preserve any inline HTML tags and attributes."
     },
     {
-      "id": "content.li.54",
+      "id": "content.li.56",
       "source": "<span class=\"journal-check\" aria-hidden=\"true\"></span><span>Raise the trade-off at the review</span>",
       "context": "LI content. Preserve any inline HTML tags and attributes."
     },
     {
-      "id": "content.h3.55",
+      "id": "content.h3.57",
       "source": "One item done; one still open.",
       "context": "H3 content. Preserve any inline HTML tags and attributes."
     },
     {
-      "id": "content.p.56",
+      "id": "content.p.58",
       "source": "Mark the note in progress to put it in the board’s In Progress lane. The work-in-progress limit caps how many notes carry that status. You choose the limit.",
       "context": "P content. Preserve any inline HTML tags and attributes."
     },
     {
-      "id": "content.span.57",
+      "id": "content.span.59",
       "source": "On the board",
       "context": "SPAN content. Preserve any inline HTML tags and attributes."
     },
     {
-      "id": "content.span.58",
+      "id": "content.span.60",
       "source": "Open",
       "context": "SPAN content. Preserve any inline HTML tags and attributes."
     },
     {
-      "id": "content.span.59",
+      "id": "content.span.61",
       "source": "In progress",
       "context": "SPAN content. Preserve any inline HTML tags and attributes."
     },
     {
-      "id": "content.span.60",
+      "id": "content.span.62",
       "source": "Why are we reviewing this again? <span class=\"journal-card-progress\">1/2",
       "context": "SPAN content. Preserve any inline HTML tags and attributes."
     },
     {
-      "id": "content.span.61",
+      "id": "content.span.63",
       "source": "Done",
       "context": "SPAN content. Preserve any inline HTML tags and attributes."
     },
     {
-      "id": "content.h2.62",
+      "id": "content.h2.64",
       "source": "ioths",
       "context": "H2 content. Preserve any inline HTML tags and attributes."
     },
     {
-      "id": "content.p.63",
+      "id": "content.p.65",
       "source": "For iPhone and iPad.",
       "context": "P content. Preserve any inline HTML tags and attributes."
     },
     {
-      "id": "content.p.64",
+      "id": "content.p.66",
       "source": "Using the app",
       "context": "P content. Preserve any inline HTML tags and attributes."
     },
     {
-      "id": "content.p.65",
+      "id": "content.p.67",
       "source": "There’s no ioths account to create. Notes stay on your device unless you choose an external storage destination.",
       "context": "P content. Preserve any inline HTML tags and attributes."
     },
     {
-      "id": "content.p.66",
+      "id": "content.p.68",
       "source": "Free to use on your device. Full Unlock is a one-time purchase, not a subscription: US$14.99 in the United States and €17.99 in the euro area, with equivalent prices set by the App Store elsewhere. It adds Files, GitHub, GitLab and OneDrive storage, and export.",
       "context": "P content. Preserve any inline HTML tags and attributes."
     },
     {
-      "id": "content.p.67",
+      "id": "content.p.69",
       "source": "Usage analytics are off unless you turn them on; they never include note content, titles, or tags. Nothing is sold or used to train an AI model. Read the <a href=\"/legal/privacy\">Privacy Policy</a>.",
       "context": "P content. Preserve any inline HTML tags and attributes."
     },
     {
-      "id": "content.a.68",
+      "id": "content.a.70",
       "source": "<img src=\"/assets/marketing/download-on-the-app-store.svg\" alt=\"Download on the App Store\" width=\"144\" height=\"48\">",
       "context": "A content. Preserve any inline HTML tags and attributes."
     },
     {
-      "id": "content.a.69",
+      "id": "content.a.71",
       "source": "Questions or feedback? Contact support",
       "context": "A content. Preserve any inline HTML tags and attributes."
     },
     {
-      "id": "content.p.70",
+      "id": "content.p.72",
       "source": "03 / About",
       "context": "P content. Preserve any inline HTML tags and attributes."
     },
     {
-      "id": "content.p.71",
+      "id": "content.p.73",
       "source": "Why it exists.",
       "context": "P content. Preserve any inline HTML tags and attributes."
     },
     {
-      "id": "content.h2.72",
+      "id": "content.h2.74",
       "source": "Why I made it.",
       "context": "H2 content. Preserve any inline HTML tags and attributes."
     },
     {
-      "id": "content.p.73",
+      "id": "content.p.75",
       "source": "I built ioths for myself because the notes apps I had tried never quite fitted, either in what they did or how they felt to use.",
       "context": "P content. Preserve any inline HTML tags and attributes."
     },
     {
-      "id": "content.p.74",
+      "id": "content.p.76",
       "source": "The result is fairly specific: somewhere to write on the phone, keep the file, and add tasks without copying the thought into another tool.",
       "context": "P content. Preserve any inline HTML tags and attributes."
     },
     {
-      "id": "content.p.75",
+      "id": "content.p.77",
       "source": "04 / The icon",
       "context": "P content. Preserve any inline HTML tags and attributes."
     },
     {
-      "id": "content.p.76",
+      "id": "content.p.78",
       "source": "What it refers to.",
       "context": "P content. Preserve any inline HTML tags and attributes."
     },
     {
-      "id": "content.h2.77",
+      "id": "content.h2.79",
       "source": "A note, dissolving into cells.",
       "context": "H2 content. Preserve any inline HTML tags and attributes."
     },
     {
-      "id": "content.p.78",
+      "id": "content.p.80",
       "source": "The icon nods to Conway’s Game of Life: a grid of cells that changes by a few fixed rules.",
       "context": "P content. Preserve any inline HTML tags and attributes."
     },
     {
-      "id": "content.summary.79",
+      "id": "content.summary.81",
       "source": "The rules, in full",
       "context": "SUMMARY content. Preserve any inline HTML tags and attributes."
     },
     {
-      "id": "content.p.80",
+      "id": "content.p.82",
       "source": "Conway’s Game of Life is played on a grid of square cells. Each cell is either alive or empty. To find the next generation, count each cell’s neighbours: the eight cells that touch it, diagonals included. Then apply four rules.",
       "context": "P content. Preserve any inline HTML tags and attributes."
     },
     {
-      "id": "content.li.81",
+      "id": "content.li.83",
       "source": "<strong>Loneliness.</strong> A living cell with fewer than two living neighbours dies.",
       "context": "LI content. Preserve any inline HTML tags and attributes."
     },
     {
-      "id": "content.li.82",
+      "id": "content.li.84",
       "source": "<strong>Survival.</strong> A living cell with two or three living neighbours stays alive.",
       "context": "LI content. Preserve any inline HTML tags and attributes."
     },
     {
-      "id": "content.li.83",
+      "id": "content.li.85",
       "source": "<strong>Crowding.</strong> A living cell with more than three living neighbours dies.",
       "context": "LI content. Preserve any inline HTML tags and attributes."
     },
     {
-      "id": "content.li.84",
+      "id": "content.li.86",
       "source": "<strong>Birth.</strong> An empty cell with exactly three living neighbours becomes alive.",
       "context": "LI content. Preserve any inline HTML tags and attributes."
     },
     {
-      "id": "content.p.85",
+      "id": "content.p.87",
       "source": "Every cell is judged at the same moment, using only the current generation. The whole grid then changes at once. The mathematician John Conway devised the rules in 1970.",
       "context": "P content. Preserve any inline HTML tags and attributes."
     },
     {
-      "id": "content.p.86",
+      "id": "content.p.88",
       "source": "The field here is finite: the left and right edges join, as do the top and bottom, so a pattern that leaves one side returns from the other. It starts from the R-pentomino, five cells that take 1,103 generations to settle on an unbounded grid. On a small, wrapped field they unfold differently, so use Step to follow the first few generations.",
       "context": "P content. Preserve any inline HTML tags and attributes."
     },
     {
-      "id": "content.a.87",
+      "id": "content.a.89",
       "source": "More on emergence at Plato’s Cave <span aria-hidden=\"true\">↗</span>",
       "context": "A content. Preserve any inline HTML tags and attributes."
     },
     {
-      "id": "content.span.88",
+      "id": "content.span.90",
       "source": "Fig. 02 / Game of Life",
       "context": "SPAN content. Preserve any inline HTML tags and attributes."
     },
     {
-      "id": "content.span.89",
+      "id": "content.span.91",
       "source": "Seed: R-pentomino",
       "context": "SPAN content. Preserve any inline HTML tags and attributes."
     },
     {
-      "id": "content.p.90",
+      "id": "content.p.92",
       "source": "This interactive figure needs JavaScript and canvas support. It begins with five living cells in an R-pentomino pattern; the rules are described in the text beside it.",
       "context": "P content. Preserve any inline HTML tags and attributes."
     },
     {
-      "id": "content.button.91",
+      "id": "content.button.93",
       "source": "Start",
       "context": "BUTTON content. Preserve any inline HTML tags and attributes."
     },
     {
-      "id": "content.button.92",
+      "id": "content.button.94",
       "source": "Step",
       "context": "BUTTON content. Preserve any inline HTML tags and attributes."
     },
     {
-      "id": "content.button.93",
+      "id": "content.button.95",
       "source": "Reset",
       "context": "BUTTON content. Preserve any inline HTML tags and attributes."
     },
     {
-      "id": "content.p.95",
+      "id": "content.p.97",
       "source": "Start runs the field. Step advances one generation. Reset returns to the seed.",
       "context": "P content. Preserve any inline HTML tags and attributes."
     },
     {
-      "id": "content.p.96",
+      "id": "content.p.98",
       "source": "ioths / An independent tool by Bedrock Rebellion",
       "context": "P content. Preserve any inline HTML tags and attributes."
     },
     {
-      "id": "content.a.97",
+      "id": "content.a.99",
       "source": "Guides",
       "context": "A content. Preserve any inline HTML tags and attributes."
     },
     {
-      "id": "content.a.98",
+      "id": "content.a.100",
       "source": "Changelog",
       "context": "A content. Preserve any inline HTML tags and attributes."
     },
     {
-      "id": "content.a.99",
+      "id": "content.a.101",
       "source": "Contact",
       "context": "A content. Preserve any inline HTML tags and attributes."
     },
     {
-      "id": "content.a.100",
+      "id": "content.a.102",
       "source": "Privacy",
       "context": "A content. Preserve any inline HTML tags and attributes."
     },
     {
-      "id": "content.a.101",
+      "id": "content.a.103",
       "source": "Terms",
       "context": "A content. Preserve any inline HTML tags and attributes."
     },
     {
-      "id": "content.a.102",
+      "id": "content.a.104",
       "source": "Legal notice",
       "context": "A content. Preserve any inline HTML tags and attributes."
     },
     {
-      "id": "content.p.103",
+      "id": "content.p.105",
       "source": "Apple, the Apple logo, iPhone, and iPad are trademarks of Apple Inc., registered in the U.S. and other countries. App Store is a service mark of Apple Inc.",
       "context": "P content. Preserve any inline HTML tags and attributes."
     },

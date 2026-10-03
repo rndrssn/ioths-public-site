@@ -109,6 +109,14 @@
           <div class="journal-point"><h3 id="capture-title">Capture from wherever you are.</h3><p>Type, dictate, take a photo or record a voice note. Share a web link and it becomes a note named after the page; share a PDF and it is converted to Markdown on the device. Moving from Google Keep? Import a Takeout export, checklists and labels included.</p></div>
           <div class="journal-point"><h3 id="obsidian-title">Already use Obsidian?</h3><p>ioths is not trying to replace it. Use it as the phone side: write into a folder of your vault, and keep that folder’s tasks on a board with a work-in-progress limit, with no plugins to set up. Obsidian reads the notes as they are. Writing into a vault folder is part of Full Unlock; <a href="/guides/obsidian-vault-on-iphone">see how it works</a>.</p></div>
         </div>
+        <figure class="journal-shots journal-video" data-preview-video>
+          <div class="journal-plate-head journal-label"><span>PDFs become notes</span><button type="button" class="journal-video-toggle" aria-controls="film-pdf" hidden><span data-video-state="playing">Pause</span><span data-video-state="paused" hidden>Play</span></button></div>
+          <video id="film-pdf" class="journal-preview-video" controls muted loop playsinline preload="none" poster="/assets/marketing/preview-pdf-poster.png" data-mobile-poster="/assets/marketing/preview-pdf-mobile-poster.png" aria-describedby="film-pdf-caption">
+            <source src="/assets/marketing/preview-pdf-mobile.mp4" type="video/mp4" media="(max-width: 600px)">
+            <source src="/assets/marketing/preview-pdf.mp4" type="video/mp4">
+          </video>
+          <figcaption id="film-pdf-caption" class="journal-plate-caption">A PDF shared from Files to ioths, converted to Markdown on the device and reviewed before saving, then the saved note and the Markdown file behind it.</figcaption>
+        </figure>
         <div class="journal-download journal-download--inline">
           <a class="app-store-badge" href="https://apps.apple.com/app/id6787224776" target="_blank" rel="noopener noreferrer" aria-label="Download ioths on the App Store"><img src="/assets/marketing/download-on-the-app-store.svg" alt="Download on the App Store" width="144" height="48"></a>
           <p class="journal-footnote">For iPhone and iPad.<br>No ioths account required.</p>
@@ -203,6 +211,7 @@ original scope. Is that still workable?
     </section>
   </main>
   <footer class="journal-footer"><div class="journal-wrap"><p>ioths / An independent tool by Bedrock Rebellion</p><nav aria-label="Legal and support"><a href="/guides/">Guides</a><a href="/changelog">Changelog</a><a href="/support">Contact</a><a href="/legal/privacy">Privacy</a><a href="/legal/terms">Terms</a><a href="/legal/legal-notice">Legal notice</a></nav><p class="journal-trademark">Apple, the Apple logo, iPhone, and iPad are trademarks of Apple Inc., registered in the U.S. and other countries. App Store is a service mark of Apple Inc.</p></div></footer>
+  <script src="/assets/preview-video.js" defer></script>
   <script>
     (() => {
       if (window.location.pathname !== '/' && window.location.pathname !== '/index.html') return;
@@ -246,58 +255,6 @@ original scope. Is that still workable?
         controls.hidden = false;
         buttons.forEach((button) => button.addEventListener('click', () => select(button.dataset.stage)));
       });
-    })();
-    (() => {
-      // Each film plays only while at least half of it is on screen, never for
-      // visitors who ask for reduced motion, and always has a visible pause
-      // control (WCAG 2.2.2). Without script the browser's own controls stay.
-      const figures = [...document.querySelectorAll('[data-preview-video]')];
-      if (figures.length === 0) return;
-      const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
-      const narrow = window.matchMedia('(max-width: 600px)');
-      figures.forEach((figure) => {
-        const video = figure.querySelector('video');
-        const toggle = figure.querySelector('.journal-video-toggle');
-        const states = [...toggle.querySelectorAll('[data-video-state]')];
-        // A poster cannot carry a media query, so the portrait film's poster is swapped in here.
-        if (narrow.matches && video.dataset.mobilePoster) video.poster = video.dataset.mobilePoster;
-        // The browser picks the film once, at load; lock the frame to that film's
-        // shape so rotating the phone or resizing the window does not letterbox it.
-        if (video.dataset.mobilePoster) video.dataset.shape = narrow.matches ? 'tall' : 'wide';
-        const label = () => {
-          const state = video.paused ? 'paused' : 'playing';
-          states.forEach((span) => { span.hidden = span.dataset.videoState !== state; });
-        };
-        video.removeAttribute('controls');
-        toggle.hidden = false;
-        toggle.addEventListener('click', () => {
-          if (video.paused) {
-            figure.dataset.held = 'false';
-            video.preload = 'auto';
-            video.play().catch(label);
-          } else {
-            figure.dataset.held = 'true';
-            video.pause();
-          }
-        });
-        video.addEventListener('play', label);
-        video.addEventListener('pause', label);
-        label();
-      });
-      if (!('IntersectionObserver' in window)) return;
-      const observer = new IntersectionObserver((entries) => {
-        entries.forEach((entry) => {
-          const video = entry.target.querySelector('video');
-          if (entry.intersectionRatio >= 0.5) {
-            if (reduceMotion.matches || entry.target.dataset.held === 'true') return;
-            video.preload = 'auto';
-            video.play().catch(() => {});
-          } else if (!video.paused) {
-            video.pause();
-          }
-        });
-      }, { threshold: [0, 0.5] });
-      figures.forEach((figure) => observer.observe(figure));
     })();
     (() => {
       const canvas = document.getElementById('journal-life-field');
