@@ -27,10 +27,10 @@
   <main id="main" class="journal-document-main">
     <p class="journal-document-label journal-document-accent">Legal / privacy</p>
     <h1>Privacy Policy</h1>
-    <p class="meta">Effective 27 September 2026 · Version 2026.10.0</p>
+    <p class="meta">Effective 30 October 2026 · Version 2026.10.1</p>
 
     <div class="callout journal-document-summary">
-      <p>The short version: IOTHS is offline-first. Your notes stay on your device. We never read them, sell them, or use them to train any model. In the app, analytics stay off unless you turn them on. The public marketing site uses separate, cookie-free page-view analytics as described below. Link previews are on by default and can be turned off.</p>
+      <p>The short version: IOTHS is offline-first. Your notes stay on your device. We never read them, sell them, or use them to train any model. In the app, analytics stay off unless you turn them on. The public marketing site uses separate, cookie-free page-view analytics as described below. Link previews are on by default and can be turned off. So your devices can find one another's Library, each one shares where its Library is kept and how many notes it has with your other devices through your iCloud account; you can turn this off.</p>
     </div>
 
     <section>
@@ -59,6 +59,22 @@
     </section>
 
     <section>
+      <h2>Your devices</h2>
+      <p>So that a new iPhone, iPad, or Mac can offer the Library you already use, and so IOTHS can tell you when two of your devices use different Libraries, each device stores one small record in Apple's iCloud key-value storage. This is on by default. The record is kept under your own iCloud account and is available only to IOTHS on devices signed in to the same Apple ID. It does not pass through any IOTHS server, and we cannot see it.</p>
+      <p>Each record contains exactly:</p>
+      <ul>
+        <li>a random identifier IOTHS creates for the device</li>
+        <li>the device's name: the name you give it in IOTHS, otherwise its system name where Apple makes it available, otherwise its model (for example "iPhone 17 Pro")</li>
+        <li>the device type (iPhone, iPad, or Mac) and where its Library is kept (only on that device, a folder, GitHub, GitLab, or OneDrive)</li>
+        <li>a short code derived one-way from the Library's location, so two devices can tell whether they use the same Library</li>
+        <li>the Library's location: the repository or project, branch, and folder path for GitHub or GitLab, or the folder's name or path for a Files folder</li>
+        <li>how many notes the Library has, and when the record was last updated</li>
+      </ul>
+      <p>It never contains note content, note titles, tags, or credentials.</p>
+      <p>You can turn this off under <strong>Settings → Privacy → Show my Library on my other devices</strong>. Turning it off removes this device's record from iCloud at once and stops IOTHS reading the other devices' records. iCloud key-value storage is provided by Apple and governed by <a href="https://www.apple.com/legal/privacy/" rel="noopener noreferrer" target="_blank">Apple's Privacy Policy</a>.</p>
+    </section>
+
+    <section>
       <h2>Diagnostics and analytics</h2>
       <p>If you choose to enable anonymous analytics, IOTHS collects usage signals via <a href="https://telemetrydeck.com" rel="noopener noreferrer" target="_blank">TelemetryDeck</a>, a privacy-first analytics platform. Signals are hashed on your device before transmission — TelemetryDeck cannot identify individual users, and neither can we.</p>
       <p>We collect signals for:</p>
@@ -71,6 +87,7 @@
         <li>GitHub authorization started, completed, or failed — only a coarse result category, never an account, repository, path, code, or credential</li>
         <li>GitLab authorization started, completed, or failed — only a coarse result category, never an account, project, path, code, or credential</li>
         <li>OneDrive authorization started, completed, or failed — only a coarse result category, never a Microsoft account, tenant, drive, folder, code, or credential</li>
+        <li>The banner saying another of your devices uses a different Library shown, all your devices using one Library again, and sharing your Library with your other devices turned off — never a device name, Library, location, or note count</li>
       </ul>
       <p>No signal ever includes note content, note titles, tags, or any data derived from what you write. TelemetryDeck's own privacy policy is at <a href="https://telemetrydeck.com/privacy" rel="noopener noreferrer" target="_blank">telemetrydeck.com/privacy</a>.</p>
       <p>Analytics are optional and off by default. You can turn them on or off in the app under <strong>Settings → Privacy → Help improve IOTHS</strong>. When off, no signals are sent — not even the session signal — until you choose to turn them on.</p>
@@ -95,6 +112,7 @@
       <ul>
         <li><strong>TelemetryDeck</strong> — anonymous usage analytics as described above. Governed by <a href="https://telemetrydeck.com/privacy" rel="noopener noreferrer" target="_blank">TelemetryDeck's Privacy Policy</a>.</li>
         <li><strong>TelemetryDeck (website)</strong> — basic page-view analytics for the public marketing site as described above, kept in a separate project from IOTHS app analytics. Governed by <a href="https://telemetrydeck.com/privacy" rel="noopener noreferrer" target="_blank">TelemetryDeck's Privacy Policy</a>.</li>
+        <li><strong>Apple iCloud key-value storage</strong> (unless you turn off "Show my Library on my other devices") — each device's record as described under "Your devices". Governed by <a href="https://www.apple.com/legal/privacy/" rel="noopener noreferrer" target="_blank">Apple's Privacy Policy</a>.</li>
         <li><strong>Your chosen Files provider</strong> (if you select an external folder) — for an iCloud Drive folder this is Apple, governed by <a href="https://www.apple.com/legal/privacy/" rel="noopener noreferrer" target="_blank">Apple's Privacy Policy</a>. If you choose a folder belonging to a different provider, that provider's own privacy policy governs the files you place there.</li>
         <li><strong>GitHub</strong> (if you enable GitHub sync) — governed by <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener noreferrer" target="_blank">GitHub's Privacy Statement</a>.</li>
         <li><strong>GitLab</strong> (if you enable GitLab sync) — governed by <a href="https://about.gitlab.com/privacy/" rel="noopener noreferrer" target="_blank">GitLab's Privacy Statement</a>.</li>
@@ -107,6 +125,7 @@
       <h2>Data retention and deletion</h2>
       <p>Because we do not collect personal data or note content, there is nothing for us to delete on your behalf.</p>
       <p>Deleting the app removes the note data stored locally on your device. It does <strong>not</strong> delete copies already written to an external Files-provider folder, a GitHub repository, a GitLab project, or a OneDrive application folder — those copies stay with the provider under your own account. Delete them there if you want them gone.</p>
+      <p>Deleting the app also does not remove the device's record from iCloud key-value storage. To remove it, turn off <strong>Show my Library on my other devices</strong> before deleting the app. Your other devices ignore a record that has not been updated for 90 days.</p>
     </section>
 
     <section>
