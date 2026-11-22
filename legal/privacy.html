@@ -27,7 +27,7 @@
   <main id="main" class="journal-document-main">
     <p class="journal-document-label journal-document-accent">Legal / privacy</p>
     <h1>Privacy Policy</h1>
-    <p class="meta">Effective 4 November 2026 · Version 2026.11.0</p>
+    <p class="meta">Effective 22 November 2026 · Version 2026.11.1</p>
 
     <div class="callout journal-document-summary">
       <p>The short version: IOTHS is offline-first. Your notes stay on your device. We never read them, sell them, or use them to train any model. In the app, analytics stay off unless you turn them on. The public marketing site uses separate, cookie-free page-view analytics as described below. Link previews are on by default and can be turned off. So your devices can find one another's Library, each one shares where its Library is kept and how many notes it has with your other devices through your iCloud account; you can turn this off.</p>
@@ -81,9 +81,13 @@
       <ul>
         <li>Note creation — type only (plain, task, camera, or voice), never the content</li>
         <li>Note archiving and moving to trash</li>
-        <li>Search being used — a count, not the query text</li>
+        <li>Search being used — never the query text</li>
         <li>Editor mode toggled between natural and markdown view</li>
         <li>Appearance setting changed</li>
+        <li>Language setting changed — the language chosen, or that it follows the system</li>
+        <li>Main view changed — the layout (list, tile, or Kanban), the density (comfortable or compact), or what the Kanban board shows (notes or tasks)</li>
+        <li>Work-in-progress limit changed — the limit chosen (off, or 1 to 9), never what is in progress</li>
+        <li>Library health — a scan finding an unreadable file, a duplicate note identity, a note not yet downloaded, or conflict copies brought in; the Library folder becoming unreachable; or a note being saved as a conflict copy — only the kind of problem, never a file name, path, count, or content</li>
         <li>GitHub authorization started, completed, or failed — only a coarse result category, never an account, repository, path, code, or credential</li>
         <li>GitLab authorization started, completed, or failed — only a coarse result category, never an account, project, path, code, or credential</li>
         <li>OneDrive authorization started, completed, or failed — only a coarse result category, never a Microsoft account, tenant, drive, folder, code, or credential</li>
@@ -107,6 +111,12 @@
     </section>
 
     <section>
+      <h2>Shared links</h2>
+      <p>When you share a web link to IOTHS from another app, IOTHS fetches that page once, directly from your device, to name the new note after the page's title, or to convert the page to Markdown if it is a PDF. This happens for every link you share, whatever the link-preview setting. Only web (http and https) links are fetched, and the link still becomes a note if the fetch fails.</p>
+      <p>The request carries no cookies, and nothing from it is kept in a cache. The website may receive the URL, your IP address, and ordinary web request metadata. IOTHS sends nothing else with it: no note content, note titles, tags, or other shared items.</p>
+    </section>
+
+    <section>
       <h2>Third-party services</h2>
       <p>IOTHS uses the following third-party services:</p>
       <ul>
@@ -118,7 +128,7 @@
         <li><strong>GitLab</strong> (if you enable GitLab sync) — governed by <a href="https://about.gitlab.com/privacy/" rel="noopener noreferrer" target="_blank">GitLab's Privacy Statement</a>.</li>
         <li><strong>Microsoft</strong> (if you enable OneDrive sync) — governed by the <a href="https://privacy.microsoft.com/privacystatement" rel="noopener noreferrer" target="_blank">Microsoft Privacy Statement</a>.</li>
       </ul>
-      <p>Unless you turn off link previews, websites linked from notes receive ordinary web requests for the linked URLs. Apart from the services described above and websites contacted for optional link previews, no other third-party service receives your data.</p>
+      <p>Unless you turn off link previews, websites linked from notes receive ordinary web requests for the linked URLs, and a website whose link you share to IOTHS receives one request for it. Apart from the services described above and websites contacted for link previews or shared links, no other third-party service receives your data.</p>
     </section>
 
     <section>

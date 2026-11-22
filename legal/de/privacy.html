@@ -27,7 +27,7 @@
   <main id="main" class="journal-document-main">
     <p class="journal-document-label journal-document-accent">Rechtliches / Datenschutz</p>
     <h1>Datenschutzerklärung</h1>
-    <p class="meta">Gültig ab 4. November 2026 · Version 2026.11.0</p>
+    <p class="meta">Gültig ab 22. November 2026 · Version 2026.11.1</p>
 
     <div class="callout journal-document-summary">
       <p>Kurz gefasst: IOTHS ist Offline-first. Ihre Notizen bleiben auf Ihrem Gerät. Wir lesen sie nie, verkaufen sie nie und nutzen sie nie, um ein Modell zu trainieren. In der App bleiben Analysen deaktiviert, bis Sie sie einschalten. Die öffentliche Marketingwebsite verwendet separate, cookie-freie Seitenaufruf-Analysen wie unten beschrieben. Link-Vorschauen sind standardmäßig aktiviert und können deaktiviert werden. Damit Ihre Geräte die Bibliothek der jeweils anderen finden, teilt jedes über Ihr iCloud-Konto mit Ihren anderen Geräten, wo seine Bibliothek liegt und wie viele Notizen sie enthält; Sie können das deaktivieren.</p>
@@ -81,9 +81,13 @@
       <ul>
         <li>Notizerstellung – nur die Art (einfach, Aufgabe, Kamera oder Sprache), niemals den Inhalt</li>
         <li>Archivieren von Notizen und Verschieben in den Papierkorb</li>
-        <li>Nutzung der Suche – eine Zählung, nicht der Suchtext</li>
+        <li>Nutzung der Suche – niemals der Suchtext</li>
         <li>Umschalten des Editor-Modus zwischen natürlicher und Markdown-Ansicht</li>
         <li>Änderung der Darstellungseinstellung</li>
+        <li>Änderung der Spracheinstellung – die gewählte Sprache oder dass sie dem System folgt</li>
+        <li>Änderung der Hauptansicht – das Layout (Liste, Kacheln oder Kanban), die Dichte (komfortabel oder kompakt) oder was das Kanban-Board zeigt (Notizen oder Aufgaben)</li>
+        <li>Änderung der Begrenzung für laufende Arbeit – der gewählte Wert (aus oder 1 bis 9), niemals was in Arbeit ist</li>
+        <li>Zustand der Bibliothek – ein Scan findet eine nicht lesbare Datei, eine doppelte Notizkennung, eine noch nicht heruntergeladene Notiz oder übernommene Konfliktkopien; der Bibliotheksordner wird unerreichbar; oder eine Notiz wird als Konfliktkopie gespeichert – nur die Art des Problems, niemals Dateiname, Pfad, Anzahl oder Inhalt</li>
         <li>Start, Abschluss oder Fehlschlag der GitHub-Autorisierung – nur eine grobe Ergebniskategorie, niemals Konto, Repository, Pfad, Code oder Anmeldedaten</li>
         <li>Start, Abschluss oder Fehlschlag der GitLab-Autorisierung – nur eine grobe Ergebniskategorie, niemals Konto, Projekt, Pfad, Code oder Anmeldedaten</li>
         <li>Start, Abschluss oder Fehlschlag der OneDrive-Autorisierung – nur eine grobe Ergebniskategorie, niemals Microsoft-Konto, Mandant, Laufwerk, Ordner, Code oder Anmeldedaten</li>
@@ -107,6 +111,12 @@
     </section>
 
     <section>
+      <h2>Geteilte Links</h2>
+      <p>Wenn Sie aus einer anderen App einen Weblink an IOTHS teilen, ruft IOTHS diese Seite einmal direkt von Ihrem Gerät ab, um die neue Notiz nach dem Seitentitel zu benennen oder die Seite, falls es sich um ein PDF handelt, in Markdown umzuwandeln. Das geschieht für jeden geteilten Link, unabhängig von der Einstellung für Link-Vorschauen. Abgerufen werden nur Weblinks (http und https), und der Link wird auch dann zur Notiz, wenn der Abruf fehlschlägt.</p>
+      <p>Die Anfrage enthält keine Cookies, und nichts daraus wird zwischengespeichert. Die Website kann die URL, Ihre IP-Adresse und übliche Webanfragedaten erhalten. IOTHS sendet nichts weiter mit: keine Notizinhalte, Notiztitel, Tags oder andere geteilte Inhalte.</p>
+    </section>
+
+    <section>
       <h2>Dienste von Drittanbietern</h2>
       <p>IOTHS nutzt die folgenden Dienste von Drittanbietern:</p>
       <ul>
@@ -118,7 +128,7 @@
         <li><strong>GitLab</strong> (wenn Sie die GitLab-Synchronisierung aktivieren) – es gilt die <a href="https://about.gitlab.com/privacy/" rel="noopener noreferrer" target="_blank">Datenschutzerklärung von GitLab</a>.</li>
         <li><strong>Microsoft</strong> (wenn Sie die OneDrive-Synchronisierung aktivieren) – es gilt die <a href="https://privacy.microsoft.com/privacystatement" rel="noopener noreferrer" target="_blank">Microsoft-Datenschutzerklärung</a>.</li>
       </ul>
-      <p>Sofern Sie Link-Vorschauen nicht deaktivieren, erhalten aus Notizen verlinkte Websites gewöhnliche Webanfragen für die verlinkten URLs. Abgesehen von den oben beschriebenen Diensten und Websites, die für optionale Link-Vorschauen kontaktiert werden, erhält kein anderer Drittanbieterdienst Ihre Daten.</p>
+      <p>Sofern Sie Link-Vorschauen nicht deaktivieren, erhalten aus Notizen verlinkte Websites gewöhnliche Webanfragen für die verlinkten URLs, und eine Website, deren Link Sie an IOTHS teilen, erhält dafür eine Anfrage. Abgesehen von den oben beschriebenen Diensten und Websites, die für Link-Vorschauen oder geteilte Links kontaktiert werden, erhält kein anderer Drittanbieterdienst Ihre Daten.</p>
     </section>
 
     <section>
