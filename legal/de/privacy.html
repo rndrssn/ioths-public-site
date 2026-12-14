@@ -27,7 +27,7 @@
   <main id="main" class="journal-document-main">
     <p class="journal-document-label journal-document-accent">Rechtliches / Datenschutz</p>
     <h1>Datenschutzerklärung</h1>
-    <p class="meta">Gültig ab 8. Dezember 2026 · Version 2026.12.0</p>
+    <p class="meta">Gültig ab 10. Dezember 2026 · Version 2026.12.1</p>
 
     <div class="callout journal-document-summary">
       <p>Kurz gefasst: IOTHS ist Offline-first. Ihre Notizen bleiben auf Ihrem Gerät. Wir lesen sie nie, verkaufen sie nie und nutzen sie nie, um ein Modell zu trainieren. In der App bleiben Analysen deaktiviert, bis Sie sie einschalten. Die öffentliche Marketingwebsite verwendet separate, cookie-freie Seitenaufruf-Analysen wie unten beschrieben. Link-Vorschauen sind standardmäßig aktiviert und können deaktiviert werden. Damit Ihre Geräte die Bibliothek der jeweils anderen finden, teilt jedes über Ihr iCloud-Konto mit Ihren anderen Geräten, wo seine Bibliothek liegt und wie viele Notizen sie enthält; Sie können das deaktivieren.</p>
@@ -40,7 +40,7 @@
 
     <section>
       <h2>Ihre Notizen</h2>
-      <p>Notizen werden als einfache Markdown-Dateien auf Ihrem Gerät gespeichert. Sie verlassen Ihr Gerät nur, wenn Sie einen der unten beschriebenen optionalen Vault-Modi ausdrücklich aktivieren.</p>
+      <p>Notizen werden als einfache Markdown-Dateien auf Ihrem Gerät gespeichert. Sie verlassen Ihr Gerät nur, wenn Sie einen der unten beschriebenen optionalen Vault-Modi ausdrücklich aktivieren oder die Schreibtools von Apple auf von Ihnen ausgewählten Text anwenden (siehe „Schreibtools von Apple“ unten).</p>
       <p>Wir betreiben keinen Server, der Notizinhalte empfängt, speichert oder verarbeitet. Wir haben keine Möglichkeit, Ihre Notizen zu lesen.</p>
     </section>
 
@@ -117,18 +117,25 @@
     </section>
 
     <section>
+      <h2>Schreibtools von Apple</h2>
+      <p>Auf Geräten mit Apple Intelligence bietet der Editor die Schreibtools von Apple an, etwa Korrekturlesen, Umschreiben und Zusammenfassen. Sie sind Teil von iOS, iPadOS und macOS, nicht von IOTHS, und arbeiten nur, wenn Sie eines davon aufrufen, mit dem Text, den Sie auswählen.</p>
+      <p>Apple verarbeitet diesen Text auf Ihrem Gerät oder, bei manchen Anfragen, auf den Private-Cloud-Compute-Servern von Apple; es gilt <a href="https://www.apple.com/legal/privacy/" rel="noopener noreferrer" target="_blank">Apples Datenschutzerklärung</a>. Wenn Sie in den Einstellungen Ihres Geräts die ChatGPT-Erweiterung aktiviert haben, kann Apple eine Anfrage an OpenAI senden, jeweils mit Ihrer Zustimmung. IOTHS erhält oder speichert nichts von diesem Text. Wenn eine Notiz vollständig auf Ihrem Gerät bleiben soll, verwenden Sie die Schreibtools nicht für sie.</p>
+    </section>
+
+    <section>
       <h2>Dienste von Drittanbietern</h2>
       <p>IOTHS nutzt die folgenden Dienste von Drittanbietern:</p>
       <ul>
         <li><strong>TelemetryDeck</strong> – anonyme Nutzungsanalyse wie oben beschrieben. Es gilt die <a href="https://telemetrydeck.com/privacy" rel="noopener noreferrer" target="_blank">Datenschutzerklärung von TelemetryDeck</a>.</li>
         <li><strong>TelemetryDeck (Website)</strong> – einfache Seitenaufruf-Analysen für die öffentliche Marketingwebsite wie oben beschrieben, in einem separaten Projekt von den IOTHS-App-Analysen. Es gilt die <a href="https://telemetrydeck.com/privacy" rel="noopener noreferrer" target="_blank">Datenschutzerklärung von TelemetryDeck</a>.</li>
         <li><strong>iCloud-Key-Value-Speicher von Apple</strong> (sofern Sie „Meine Bibliothek auf meinen anderen Geräten zeigen“ nicht deaktivieren) – der Eintrag jedes Geräts wie unter „Ihre Geräte“ beschrieben. Es gilt <a href="https://www.apple.com/legal/privacy/" rel="noopener noreferrer" target="_blank">Apples Datenschutzerklärung</a>.</li>
+        <li><strong>Schreibtools von Apple</strong> (nur wenn Sie sie verwenden) – von Ihnen ausgewählter Text, wie unter „Schreibtools von Apple“ beschrieben. Es gilt <a href="https://www.apple.com/legal/privacy/" rel="noopener noreferrer" target="_blank">Apples Datenschutzerklärung</a>.</li>
         <li><strong>Ihr gewählter Dateianbieter</strong> (wenn Sie einen externen Ordner auswählen) – bei einem iCloud-Drive-Ordner ist dies Apple; es gilt <a href="https://www.apple.com/legal/privacy/" rel="noopener noreferrer" target="_blank">Apples Datenschutzerklärung</a>. Wenn Sie einen Ordner eines anderen Anbieters wählen, gilt für die dort abgelegten Dateien dessen eigene Datenschutzerklärung.</li>
         <li><strong>GitHub</strong> (wenn Sie die GitHub-Synchronisierung aktivieren) – es gilt die <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener noreferrer" target="_blank">Datenschutzerklärung von GitHub</a>.</li>
         <li><strong>GitLab</strong> (wenn Sie die GitLab-Synchronisierung aktivieren) – es gilt die <a href="https://about.gitlab.com/privacy/" rel="noopener noreferrer" target="_blank">Datenschutzerklärung von GitLab</a>.</li>
         <li><strong>Microsoft</strong> (wenn Sie die OneDrive-Synchronisierung aktivieren) – es gilt die <a href="https://privacy.microsoft.com/privacystatement" rel="noopener noreferrer" target="_blank">Microsoft-Datenschutzerklärung</a>.</li>
       </ul>
-      <p>Sofern Sie Link-Vorschauen nicht deaktivieren, erhalten aus Notizen verlinkte Websites gewöhnliche Webanfragen für die verlinkten URLs, und eine Website, deren Link Sie an IOTHS teilen, erhält dafür eine Anfrage. Abgesehen von den oben beschriebenen Diensten und Websites, die für Link-Vorschauen oder geteilte Links kontaktiert werden, erhält kein anderer Drittanbieterdienst Ihre Daten.</p>
+      <p>Sofern Sie Link-Vorschauen nicht deaktivieren, erhalten aus Notizen verlinkte Websites gewöhnliche Webanfragen für die verlinkten URLs, und eine Website, deren Link Sie an IOTHS teilen, erhält dafür eine Anfrage. Abgesehen von den oben beschriebenen Diensten, Apple bei Nutzung der Schreibtools und Websites, die für Link-Vorschauen oder geteilte Links kontaktiert werden, erhält kein anderer Drittanbieterdienst Ihre Daten.</p>
     </section>
 
     <section>
