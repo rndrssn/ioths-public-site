@@ -3,7 +3,12 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://ioths.bedrockrebel.app/</loc>
-    <lastmod>2026-09-20</lastmod>
+    <lastmod>2026-12-15</lastmod>
+    <image:image>
+      <image:loc>https://ioths.bedrockrebel.app/assets/marketing/mac-library-1440.png</image:loc>
+      <image:title>ioths on the Mac</image:title>
+      <image:caption>ioths for Mac in three columns: tags, notes with task progress, and the open note.</image:caption>
+    </image:image>
     <image:image>
       <image:loc>https://ioths.bedrockrebel.app/assets/marketing/library-744.png</image:loc>
       <image:title>ioths library with task progress on each note</image:title>

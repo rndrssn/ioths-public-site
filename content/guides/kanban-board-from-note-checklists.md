@@ -2,7 +2,7 @@
 title: Turn note checklists into a kanban board
 description: Add a Markdown checklist to any note and ioths puts it on a kanban board built for one person, with a work-in-progress limit, due dates, and reminders.
 published: 2026-10-01
-updated: 2026-10-01
+updated: 2026-12-15
 ---
 
 Most to-do apps ask you to copy tasks out of your notes and into a separate list. In ioths the task stays where you wrote it: a checklist inside a note is the task, and the note becomes a card on a kanban board built for one person, not a team.
@@ -32,6 +32,8 @@ Switch the Layout to **Kanban** to see your task notes in three lanes:
 You do not drag cards between lanes. A note moves as its checklist changes: tick the last box and it moves to Done. The new-note button on the board starts a task note, so a new note appears in Open straight away.
 
 The board can also show individual tasks instead of note cards, grouped under the note they came from. On iPhone, the board can use landscape.
+
+On a Mac, the board fills the window beside the sidebar. Choose **Start working** on a card, from its right-click menu, or from the Note menu; the WIP limit and reminders are under **Settings → Kanban** and **Settings → Reminders**.
 
 ## A work-in-progress limit
 

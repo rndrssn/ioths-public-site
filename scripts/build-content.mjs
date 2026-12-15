@@ -89,7 +89,7 @@ ${scripts.map((src) => `  <script src="${src}" defer></script>\n`).join('')}</he
   <main id="main" class="journal-document-main journal-content">
     ${main}
     <aside class="callout content-cta" aria-label="Get ioths">
-      <p>ioths is a free download for iPhone and iPad running iOS 18 or later. Writing and editing on your device stay free; a one-time Full Unlock, not a subscription, adds Files-folder, GitHub, GitLab, and OneDrive storage.</p>
+      <p>ioths is a free download for iPhone and iPad running iOS 18 or later, and for Mac running macOS 15 or later. Writing and editing on your device stay free; a one-time Full Unlock, not a subscription, adds Files-folder, GitHub, GitLab, and OneDrive storage on all three.</p>
       <p><a class="button-primary" href="${appStoreURL}" target="_blank" rel="noopener noreferrer">Get ioths on the App Store <span aria-hidden="true">↗</span></a></p>
     </aside>
   </main>
@@ -97,7 +97,7 @@ ${scripts.map((src) => `  <script src="${src}" defer></script>\n`).join('')}</he
     <div class="journal-document-wrap">
       <p>ioths / An independent tool by Bedrock Rebellion</p>
       <nav aria-label="Site"><a href="/guides/">Guides</a><a href="/changelog">Changelog</a><a href="/support">Contact</a><a href="/legal/privacy">Privacy</a><a href="/legal/terms">Terms</a><a href="/legal/legal-notice">Legal notice</a></nav>
-      <p class="journal-trademark">Apple, the Apple logo, iPhone, and iPad are trademarks of Apple Inc., registered in the U.S. and other countries. App Store is a service mark of Apple Inc.</p>
+      <p class="journal-trademark">Apple, the Apple logo, iPhone, iPad, Mac, and macOS are trademarks of Apple Inc., registered in the U.S. and other countries. App Store is a service mark of Apple Inc.</p>
     </div>
   </footer>
 </body>
@@ -174,7 +174,7 @@ if (guides.length > 0) {
   write('guides/index.html', page({
     urlPath: '/guides/',
     title: 'Guides — ioths',
-    description: 'How to keep Markdown notes, tasks, and a kanban board on iPhone and iPad with ioths: plain files, optional storage, and no account.',
+    description: 'How to keep Markdown notes, tasks, and a kanban board on iPhone, iPad and Mac with ioths: plain files, optional storage, and no account.',
     label: 'Guides',
     ogType: 'website',
     structuredData: [
@@ -183,7 +183,7 @@ if (guides.length > 0) {
     ],
     main: `<p class="journal-document-label journal-document-accent">Guides</p>
     <h1>Guides</h1>
-    <p class="meta">Plain-file notes and tasks on iPhone and iPad</p>
+    <p class="meta">Plain-file notes and tasks on iPhone, iPad and Mac</p>
     ${guides.map((guide) => `<section>
       <h2><a href="/guides/${guide.slug}">${escapeHTML(guide.fields.title)}</a></h2>
       <p>${escapeHTML(guide.fields.description)}</p>

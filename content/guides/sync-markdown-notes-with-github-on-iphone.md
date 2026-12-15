@@ -2,7 +2,7 @@
 title: Sync Markdown notes with GitHub from iPhone
 description: Keep notes on iPhone or iPad and sync them to a folder in your own GitHub repository as plain Markdown files. No Git app, no server, no account.
 published: 2026-10-01
-updated: 2026-10-01
+updated: 2026-12-15
 ---
 
 ioths can keep your notes on your iPhone or iPad and sync them to a folder in a GitHub repository you own. Each note lands in the repository as a plain `.md` file with YAML frontmatter, so you can read, search, and back up your notes with any tool that understands a Git repository.
@@ -23,9 +23,13 @@ ioths is not a Git client. It syncs one dedicated folder in one repository and d
 
 ioths checks repository access, the branch, and the Library folder before it saves anything. Your GitHub authorization is stored in the iOS Keychain.
 
+### On a Mac
+
+The Mac app connects the same way: open **Settings → Library** in ioths and set **Storage** to **GitHub**. Point your iPhone, iPad and Mac at the same repository folder and they share one Library. Full Unlock is bought once for all three.
+
 ## How sync behaves
 
-Your notes stay on the device, and editing never waits for the network. ioths pushes your changes to GitHub shortly after you make them and retries if you are offline. You can also push or pull by hand from **Your Controls**.
+Your notes stay on the device, and editing never waits for the network. ioths pushes your changes to GitHub shortly after you make them and retries if you are offline. You can also push or pull by hand from **Your Controls**, or on a Mac from **Settings → Sync**.
 
 What syncs: your notes with their frontmatter, attached photos and recordings, and the Archive and Trash folders. If GitHub has changes this device does not, pull before you push. When both this device and GitHub have changed, ioths stops and asks you how to resolve it instead of overwriting either side.
 

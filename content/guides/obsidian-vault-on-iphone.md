@@ -2,14 +2,14 @@
 title: Use an Obsidian vault folder on iPhone
 description: Write in your Obsidian vault from iPhone or iPad with ioths. Notes stay plain Markdown files with YAML frontmatter that Obsidian reads as they are.
 published: 2026-10-01
-updated: 2026-10-01
+updated: 2026-12-15
 ---
 
 If your notes already live in an Obsidian vault, ioths can write straight into a folder of that vault from your iPhone or iPad. Nothing is converted or imported: every note ioths saves is a plain `.md` file with YAML frontmatter, so Obsidian on your other devices sees it as an ordinary note.
 
 ## What you need
 
-- ioths with **Full Unlock**, the one-time purchase that adds Files-folder storage.
+- ioths with **Full Unlock**, the one-time purchase that adds Files-folder storage. One purchase covers iPhone, iPad and Mac.
 - A vault folder you can reach from the Files app on your iPhone or iPad, through a provider that allows folder selection. Box, Dropbox, Microsoft OneDrive, and other providers with a Files extension can work if they let apps choose a folder.
 
 ## Choose the folder
@@ -21,6 +21,10 @@ If your notes already live in an Obsidian vault, ioths can write straight into a
 ioths lists the notes at the top level of the folder you choose; notes inside subfolders are not shown. A good pattern is a dedicated folder in your vault, such as an inbox for notes captured on the go, rather than the vault root.
 
 ioths keeps its own `archive`, `trash`, and `assets` folders inside the folder you choose. Photos and voice recordings go into `assets` and are linked from the note with ordinary Markdown links.
+
+## On a Mac
+
+The Mac app can use a vault folder too. Open **Settings → Library** in ioths, set **Storage** to **Folder**, and choose the folder in your vault. The same options apply: an “ioths” subfolder, copying your current notes, and notes listed from the top level of the folder.
 
 ## What a note looks like in Obsidian
 

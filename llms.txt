@@ -1,17 +1,19 @@
 # IOTHS
 
-> IOTHS is an offline-first app for iPhone and iPad in which a checklist inside a note becomes a task on a kanban board built for one person. Each note is a portable `.md` file with YAML frontmatter, and no IOTHS account is required.
+> IOTHS is an offline-first notes app for iPhone, iPad and Mac in which a checklist inside a note becomes a task on a kanban board built for one person. Each note is a portable `.md` file with YAML frontmatter, and no IOTHS account is required.
 
 ## Product facts
 
-- Platforms: iPhone and iPad, requiring iOS 18.0 or iPadOS 18.0 or later.
+- Platforms: iPhone and iPad, requiring iOS 18.0 or iPadOS 18.0 or later, and a native Mac app requiring macOS 15.0 or later. All three are the same App Store app.
+- Mac app: a three-column window (sidebar with tags, note list or board, editor), the kanban board, Tasks, and a Tiles layout; quick capture from any app with a global keyboard shortcut (Control-Option-N by default); Go to Note or Tag with Command-K; notes drag out as their Markdown files.
+- Across devices: with a shared cloud drive folder, GitHub, GitLab, or OneDrive storage, iPhone, iPad, and Mac open the same Library of notes.
 - Core workflow: write notes, add Markdown checklists, view open tasks together, and organize note cards or individual tasks on a kanban board with a configurable work-in-progress limit.
 - File format: UTF-8 Markdown files with YAML frontmatter; compatible with an existing Markdown notes library, including the structure used by Obsidian.
-- Capture: typing, dictation, camera, voice recordings, and the Share Extension. Shared web links become notes titled with the page name; shared PDFs are converted to Markdown on device.
+- Capture: typing, dictation, camera, voice recordings, and the Share Extension (camera capture is on iPhone and iPad; the Mac has its own Share Extension and quick capture). Shared web links become notes titled with the page name; shared PDFs are converted to Markdown on device.
 - Import: Google Keep notes from a Google Takeout export, on device, with checklists, labels, and photos.
 - Privacy: notes remain on the device unless the user explicitly activates a storage or sync destination. Optional usage analytics never include note content, titles, or tags.
 - Free features: capture, editing, reading, sharing, PDF conversion, Google Keep import, tagging, task tracking, archive, and trash recovery.
-- Full Unlock: a one-time in-app purchase, not a subscription. It adds Files-folder, GitHub, GitLab, and OneDrive storage plus portable ZIP export. Price: US$14.99 in the United States and €17.99 in the euro area; other storefronts use equivalent App Store prices.
+- Full Unlock: a one-time in-app purchase, not a subscription, shared by the iPhone, iPad, and Mac apps (Restore Purchase on the Mac finds a purchase made on an iPhone). It adds Files-folder, GitHub, GitLab, and OneDrive storage plus portable ZIP export. Price: US$14.99 in the United States and €17.99 in the euro area; other storefronts use equivalent App Store prices.
 - Developer: Bedrock Rebellion.
 
 ## Canonical links
@@ -19,6 +21,7 @@
 - Product website: https://ioths.bedrockrebel.app/
 - App Store: https://apps.apple.com/app/id6787224776
 - Product features: https://ioths.bedrockrebel.app/#tasks-kanban-title
+- Mac app: https://ioths.bedrockrebel.app/#mac-title
 - Plain-file format: https://ioths.bedrockrebel.app/#plain-files-title
 - Privacy overview: https://ioths.bedrockrebel.app/#privacy-title
 - Privacy Policy: https://ioths.bedrockrebel.app/legal/privacy

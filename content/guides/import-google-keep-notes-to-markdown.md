@@ -1,14 +1,14 @@
 ---
 title: Move Google Keep notes to Markdown on iPhone
-description: Import a Google Takeout export of Google Keep into ioths on iPhone or iPad. Notes, checklists, labels, and photos become plain Markdown files, on device.
+description: Import a Google Takeout export of Google Keep into ioths on iPhone, iPad or Mac. Notes, checklists, labels, and photos become plain Markdown files, on device.
 published: 2026-10-01
-updated: 2026-10-03
+updated: 2026-12-15
 film: keep
 filmlabel: From Google Keep
 filmcaption: A Google Takeout Keep folder chosen in ioths, the counts shown before anything is written, the import, the notes under the gglkeep tag, and an imported checklist with the Markdown file behind it.
 ---
 
-ioths can turn your Google Keep notes into plain Markdown files on your iPhone or iPad. You export Keep with Google Takeout, unpack the download in the Files app, and choose the `Keep` folder. The import runs entirely on your device: no Google sign-in, no network request, and no ongoing connection to your Google account.
+ioths can turn your Google Keep notes into plain Markdown files on your iPhone, iPad or Mac. You export Keep with Google Takeout, unpack the download in the Files app, and choose the `Keep` folder. The import runs entirely on your device: no Google sign-in, no network request, and no ongoing connection to your Google account.
 
 The import is a one-way copy and is marked **Experimental** in the app. It does not change anything in Google Keep, so keep your Takeout download until you have checked the imported notes.
 
@@ -26,6 +26,10 @@ The import is a one-way copy and is marked **Experimental** in the app. It does 
 4. Confirm, and the notes appear in your Library.
 
 The import is available when your notes are stored on this device or in a Files folder. It is not offered while GitHub, GitLab, or OneDrive storage is active.
+
+### On a Mac
+
+Unpack the Takeout download in the Finder, then open **Settings → Library** in ioths and choose **Import Google Keep folder** under Google Keep. The check, the counts, and the limits are the same as on iPhone and iPad.
 
 ## What transfers
 

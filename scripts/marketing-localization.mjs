@@ -77,6 +77,11 @@ function extractSourceCatalog(html) {
     for (const [index, feature] of (application?.featureList ?? []).entries()) {
       add(`structuredData.application.feature.${index}`, feature, 'Schema.org SoftwareApplication feature. Keep concise and factual.');
     }
+    for (const video of structuredData['@graph']?.filter((entry) => entry['@type'] === 'VideoObject') ?? []) {
+      const key = video['@id'].split('#').pop();
+      add(`structuredData.video.${key}.name`, video.name, 'Schema.org VideoObject name: the film\'s title.');
+      add(`structuredData.video.${key}.description`, video.description, 'Schema.org VideoObject description. Describe only what the film shows.');
+    }
   }
 
   add('life.start', 'Start', 'Game of Life control shown while the simulation is paused.');
